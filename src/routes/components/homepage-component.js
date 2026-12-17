@@ -1,24 +1,43 @@
 import React, { useEffect, useRef, useState } from "react";
 import { addDoc, collection, serverTimestamp } from "firebase/firestore";
 import { db } from "../utils/firebase";
+import { Link } from "react-router-dom";
 import "../layout.css"; // trimmed version — see note at bottom
 
 // Replaces the 3 hardcoded <div class="hero-image position-X"> blocks
 const HERO_IMAGES = [
-  { src: "/images/cargarage.avif", alt: "Garage" },
-  { src: "/images/paintBooth.webp", alt: "Paint Booth" },
-  { src: "/images/wheelAlignment.avif", alt: "Wheel Alignment" },
+  { src: `${process.env.PUBLIC_URL}/images/cargarage.avif`, alt: "Garage" },
+  {
+    src: `${process.env.PUBLIC_URL}/images/paintBooth.webp`,
+    alt: "Paint Booth",
+  },
+  {
+    src: `${process.env.PUBLIC_URL}/images/wheelAlignment.avif`,
+    alt: "Wheel Alignment",
+  },
 ];
 
 const SERVICES = [
-  { id: 1, name: "Oil Change", image: "/images/oil_change.jpg" },
-  { id: 2, name: "Car Painting", image: "/images/paintBooth.webp" },
+  {
+    id: 1,
+    name: "Oil Change",
+    image: `${process.env.PUBLIC_URL}/images/oil_change.jpg`,
+  },
+  {
+    id: 2,
+    name: "Car Painting",
+    image: `${process.env.PUBLIC_URL}/images/paintBooth.webp`,
+  },
   {
     id: 3,
-    name: "engine_diagnostics",
-    image: "/images/engine_diagnostics.jpg",
+    name: "Engine Diagnostics",
+    image: `${process.env.PUBLIC_URL}/images/engine_diagnostics.jpg`,
   },
-  { id: 4, name: "Wheel Alignment", image: "/images/tire_replacement.jpg" },
+  {
+    id: 4,
+    name: "Wheel Alignment",
+    image: `${process.env.PUBLIC_URL}/images/tire_replacement.jpg`,
+  },
 ];
 
 function HomePage() {
@@ -139,7 +158,10 @@ function HomePage() {
           </p>
         </div>
         <div className="about-us-image">
-          <img src="/images/carGarage3.avif" alt="About Us" />
+          <img
+            src={`${process.env.PUBLIC_URL}/images/carGarage3.avif`}
+            alt="About Us"
+          />
         </div>
       </section>
 
@@ -156,14 +178,14 @@ function HomePage() {
             <p className="service-name">{SERVICES[activeService].name}</p>
           </div>
         </div>
-        <a
+        <Link
           ref={registerAnimatedRef}
           className="btn btn-primary animate-header-on-scroll"
-          href="/booking"
+          to="/booking"
           role="button"
         >
           Book Now
-        </a>
+        </Link>
       </section>
 
       <section id="contact" className="contact">
@@ -171,7 +193,10 @@ function HomePage() {
           Contact Us
         </h1>
         <div className="contact-image">
-          <img src="/images/contactUs.jpg" alt="Contact Us" />
+          <img
+            src={`${process.env.PUBLIC_URL}/images/contactUs.jpg`}
+            alt="Contact Us"
+          />
         </div>
         <div
           ref={registerAnimatedRef}
@@ -182,7 +207,10 @@ function HomePage() {
             <br />
             Phone/
             <span>
-              <img src="/images/whatsapp.png" alt="whatsapp Icon" />
+              <img
+                src={`${process.env.PUBLIC_URL}/images/whatsapp.png`}
+                alt="whatsapp Icon"
+              />
             </span>
             : (254) 728-887-485
             <br />
@@ -253,8 +281,6 @@ function HomePage() {
 
       <footer className="footer">
         <div className="footer-links">
-          <a href="/privacy">Privacy Policy</a>
-          <a href="/terms">Terms of Service</a>
           <a href="/contact">Contact</a>
         </div>
         <p>&copy; 2026 Garage Site. All rights reserved.</p>

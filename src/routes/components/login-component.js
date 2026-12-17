@@ -30,7 +30,7 @@ const LoginSplit = () => {
       <div className="row min-vh-100">
         <div className="col-md-7 d-none d-md-block p-0">
           <img
-            src="/images/cargarage.avif"
+            src={`${process.env.PUBLIC_URL}/images/cargarage.avif`}
             alt="Our garage workshop"
             className="w-100 h-100 object-fit-cover"
           />

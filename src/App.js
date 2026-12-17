@@ -10,7 +10,7 @@ import Confirmation from "./routes/components/confirmation-component";
 function App() {
   return (
     <AuthProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={process.env.PUBLIC_URL}>
         <Navbar />
         <Routes>
           <Route path="/" element={<HomePage />} />

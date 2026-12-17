@@ -34,19 +34,31 @@ function Navbar() {
             <>
               <li>
                 <a className="nav-link" href="#about">
-                  <img src="/images/gear.png" alt="" className="gear-icon" />
+                  <img
+                    src={`${process.env.PUBLIC_URL}/images/gear.png`}
+                    alt=""
+                    className="gear-icon"
+                  />
                   About
                 </a>
               </li>
               <li>
                 <a className="nav-link" href="#services">
-                  <img src="/images/gear.png" alt="" className="gear-icon" />
+                  <img
+                    src={`${process.env.PUBLIC_URL}/images/gear.png`}
+                    alt=""
+                    className="gear-icon"
+                  />
                   Services
                 </a>
               </li>
               <li>
                 <a className="nav-link" href="#contact">
-                  <img src="/images/gear.png" alt="" className="gear-icon" />
+                  <img
+                    src={`${process.env.PUBLIC_URL}/images/gear.png`}
+                    alt=""
+                    className="gear-icon"
+                  />
                   Contact
                 </a>
               </li>
