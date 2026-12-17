@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/garage-site/static/css/main.ccfe44a7.css",
+    "main.js": "/garage-site/static/js/main.7f1e4273.js",
+    "index.html": "/garage-site/index.html",
+    "main.ccfe44a7.css.map": "/garage-site/static/css/main.ccfe44a7.css.map",
+    "main.7f1e4273.js.map": "/garage-site/static/js/main.7f1e4273.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ccfe44a7.css",
+    "static/js/main.7f1e4273.js"
+  ]
+}

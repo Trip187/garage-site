@@ -1,0 +1,13 @@
+/* RESET */
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+/* Shared across every h1 in the app — navbar, hero, about-us, etc. */
+h1::first-letter {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 3rem;
+  color: #c0392b;
+}
