@@ -1,0 +1,85 @@
+/* NAVBAR */
+.navbar {
+  position: sticky;
+  top: 0;
+  height: 50px;
+  z-index: 100;
+  background-color: #fdfeff;
+  min-height: auto;
+}
+
+h1::first-letter {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 3rem;
+  color: #c0392b;
+}
+
+/* NAVIGATION */
+.main-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 15px 30px;
+  box-sizing: border-box;
+  height: 60px;
+}
+
+/* Navigation links list */
+.main-nav > ul {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Individual links */
+.nav-link {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #c0392b;
+}
+
+.nav-link.active {
+  color: #c0392b;
+  font-weight: 700;
+}
+
+.nav-user {
+  font-weight: 600;
+  color: #333;
+}
+
+.nav-logout-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+}
+.nav-logout-btn:hover {
+  color: #c0392b;
+}
+
+.gear-icon {
+  animation: spin 2s linear infinite;
+  width: 18px;
+  height: 18px;
+  margin-right: 4px;
+  vertical-align: middle;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

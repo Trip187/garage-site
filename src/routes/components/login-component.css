@@ -1,0 +1,11 @@
+/* Phones: change 35vh to make the photo taller or shorter */
+.login-photo {
+  height: 35vh;
+}
+
+/* Tablets and up: fill the whole column */
+@media (min-width: 768px) {
+  .login-photo {
+    height: 100%;
+  }
+}
